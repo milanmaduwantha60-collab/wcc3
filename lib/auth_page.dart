@@ -165,6 +165,9 @@ class _AuthPageState extends State<AuthPage> {
         _isLoading = false;
       });
       
+      // Navigate to admin dashboard after successful login
+      Navigator.pushReplacementNamed(context, '/admin-dashboard');
+      
     } catch (e) {
       setState(() {
         _message = "Login failed: ${e.toString()}";
